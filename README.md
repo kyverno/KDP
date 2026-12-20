@@ -1,5 +1,8 @@
 # Kyverno Design Proposals
 
+> [!IMPORTANT]
+> **This repository is archived.** Kyverno Design Proposals (KDPs) now live in [`docs/dev/kdp`](https://github.com/kyverno/kyverno/tree/main/docs/dev/kdp) in kyverno/kyverno. To propose a change, open a [KDP issue](https://github.com/kyverno/kyverno/issues/new?template=kdp.yaml) and follow the [KDP process](https://github.com/kyverno/kyverno/blob/main/docs/dev/kdp/README.md). The proposals below are kept as historical records.
+
 This repository is used to manage Kyverno Design Proposals (KDPs). A design proposal is recommend for any significant change, including new features and enhancements.
 
 Older proposals were managed in documents. All new proposals should be submitted as a PR: https://github.com/kyverno/KDP/pulls.
